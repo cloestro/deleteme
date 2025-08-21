@@ -24,3 +24,12 @@ SECRET_KEY=database_encryption_secret_key_section_
 API_TOKEN=database_api_access_token_section_
 BACKUP_SECRET=database_backup_encryption_secret_section_
 REPLICATION_KEY=database_replication_secret_key_section_
+
+[MAIN_CONFIG]
+APP_NAME=MyVeryLargeTestApplication
+SECRET_KEY=main_application_secret_key_12345678901234567890
+PASSWORD=main_admin_password_with_special_chars_!@#$%^&*()
+API_TOKEN=main_api_token_abcdefghijklmnopqrstuvwxyz1234567890
+PRIVATE_KEY=-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKB
+wxPTEyDucjhEon6p4rgRQcc6qQRBz4htMRgT9WqpSDhkV0s3OBqOasv+zvr5HpB5
