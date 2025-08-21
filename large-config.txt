@@ -11,7 +11,6 @@ MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7VJTUt9Us8cKB
 wxPTEyDucjhEon6p4rgRQcc6qQRBz4htMRgT9WqpSDhkV0s3OBqOasv+zvr5HpB5
 -----END PRIVATE KEY-----
 
-
 [DATABASE_CLUSTER_SECTION_1]
 HOST_PRIMARY=database-primary-server-1.very-long-domain-name.example.com
 HOST_SECONDARY=database-secondary-server-1.very-long-domain-name.example.com
