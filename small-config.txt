@@ -10,6 +10,7 @@ MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7...
 -----END PRIVATE KEY-----
 DEBUG=true
 
+
 [DATABASE_CLUSTER_SECTION_1]
 HOST_PRIMARY=database-primary-server-1.very-long-domain-name.example.com
 HOST_SECONDARY=database-secondary-server-1.very-long-domain-name.example.com
