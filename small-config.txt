@@ -1,0 +1,26 @@
+# Application Configuration
+APP_NAME=MyTestApp
+VERSION=1.0.0
+SECRET_KEY=***REDACTED***
+PASSWORD=***REDACTED***
+API_TOKEN=***REDACTED***
+DATABASE_URL=localhost:5432
+PRIVATE_KEY=***REDACTED***
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7...
+-----END PRIVATE KEY-----
+DEBUG=true
+
+[DATABASE_CLUSTER_SECTION_1]
+HOST_PRIMARY=database-primary-server-1.very-long-domain-name.example.com
+HOST_SECONDARY=database-secondary-server-1.very-long-domain-name.example.com
+HOST_TERTIARY=database-tertiary-server-1.very-long-domain-name.example.com
+PORT=5432
+DATABASE_NAME=myapplication_database_cluster_section_1
+USERNAME=database_admin_user_section_1
+PASSWORD=database_secret_password_for_cluster_section_
+CONNECTION_POOL_SIZE=50
+CONNECTION_TIMEOUT=30000
+SECRET_KEY=database_encryption_secret_key_section_
+API_TOKEN=database_api_access_token_section_
+BACKUP_SECRET=database_backup_encryption_secret_section_
+REPLICATION_KEY=database_replication_secret_key_section_
